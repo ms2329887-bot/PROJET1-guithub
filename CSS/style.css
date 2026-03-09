@@ -1,0 +1,52 @@
+/* =================================================================
+   MODULE 1 : CSS DE BASE
+   Fichier: css/style.css
+   
+   Ce fichier contient les styles de base pour notre chatbot.
+   Nous l'enrichirons dans le Module 2 !
+   ================================================================= */
+
+/* --- RESET ET VARIABLES CSS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+:root {
+    /* Couleurs principales */
+    --primary-color: #000000;
+    --secondary-color: #ffffff;
+    --accent-color: #4e1331;
+    
+    /* Couleurs de fond */
+    --bg-main: #0f172a;
+    --bg-secondary: #1e293b;
+    --bg-light: #334155;
+    
+    /* Couleurs de texte */
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    /* Messages */
+    --bot-message-bg: #1e40af;
+    --user-message-bg: #7c3aed;
+    
+    /* Espacements */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 3rem;
+    
+    /* Border radius */
+    --radius-sm: 0.5rem;
+    --radius-md: 1rem;
+    --radius-lg: 1.5rem;
+    
+    /* Ombres */
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.2);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.3);
+}
